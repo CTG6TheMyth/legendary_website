@@ -4,8 +4,8 @@ project:
 website:
   title: "Legendary Website"
   description: "A legendary website built with Quarto"
-  site-url: "https://yourusername.github.io/legendary_website"  # Replace with your GitHub Pages URL
-  repo-url: "https://github.com/yourusername/legendary_website"  # Replace with your repo URL
+  site-url: "https://CTG6TheMyth.github.io/legendary_website"
+  repo-url: "https://github.com/CTG6TheMyth/legendary_website"
   repo-actions: [edit, issue]
 
   navbar:
