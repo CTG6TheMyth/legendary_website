@@ -31,6 +31,39 @@ Themes, layouts, and more
 :::
 :::
 
+---
+title: "Welcome to the Legendary Website"
+subtitle: "Your gateway to amazing content"
+author: "Your Name"
+date: today
+format: html
+---
+
+::: {.hero}
+# Welcome to the Legendary Website
+
+This is the cover page of your legendary website built with Quarto. Here you can showcase your projects, blog posts, or any other content you want to share with the world.
+:::
+
+## Features
+
+::: {.grid}
+::: {.g-col-4}
+### 🚀 Easy to use
+Built with Quarto for seamless publishing
+:::
+
+::: {.g-col-4}
+### 🌐 GitHub Pages ready
+Deploy directly to GitHub Pages
+:::
+
+::: {.g-col-4}
+### 🎨 Customizable
+Themes, layouts, and more
+:::
+:::
+
 ## Get Started
 
 Explore the site using the navigation above, or check out our [about page](about.qmd).
@@ -38,3 +71,5 @@ Explore the site using the navigation above, or check out our [about page](about
 ::: {.callout-note}
 This website is hosted on GitHub Pages. To deploy, push your changes to the main branch and enable Pages in your repository settings.
 :::
+
+<!-- Trigger deployment -->
