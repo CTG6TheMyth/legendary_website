@@ -1,0 +1,18 @@
+---
+title: "About"
+---
+
+# About This Website
+
+This website is built using Quarto, a powerful publishing system that allows you to create beautiful websites, books, and documents from markdown.
+
+## Technology Stack
+
+- **Quarto**: For content creation and publishing
+- **Markdown**: For writing content
+- **HTML/CSS**: For styling and layout
+- **GitHub Pages**: For hosting
+
+## Contact
+
+Feel free to reach out if you have any questions!
