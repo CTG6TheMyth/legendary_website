@@ -8,12 +8,19 @@ format: html
 
 <script>
 function updateDate() {
-  const now = new Date();
-  const estTime = new Date(now.toLocaleString('en-US', { timeZone: 'America/New_York' }));
-  const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
-  const dateString = estTime.toLocaleDateString('en-US', options);
-  const timeString = estTime.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true });
-  document.getElementById('dynamic-date').textContent = `${dateString} at ${timeString} EST`;
+  const estFormatter = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/New_York',
+    weekday: 'long',
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+    hour: '2-digit',
+    minute: '2-digit',
+    second: '2-digit',
+    hour12: true
+  });
+  const dateTimeString = estFormatter.format(new Date());
+  document.getElementById('dynamic-date').textContent = dateTimeString + ' EST';
 }
 
 updateDate();
