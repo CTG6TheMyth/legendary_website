@@ -6,45 +6,10 @@ date: today
 format: html
 ---
 
-<script>
-function updateDate() {
-  const now = new Date();
-  const estFormatter = new Intl.DateTimeFormat('en-US', {
-    timeZone: 'America/New_York',
-    weekday: 'long',
-    year: 'numeric',
-    month: 'long',
-    day: 'numeric',
-    hour: '2-digit',
-    minute: '2-digit',
-    second: '2-digit',
-    hour12: true
-  });
-  const dateTimeString = estFormatter.format(now);
-  const dateElement = document.getElementById('dynamic-date');
-  if (dateElement) {
-    dateElement.textContent = dateTimeString + ' EST';
-  }
-}
-
-// Wait for DOM to be ready before initial update
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', () => {
-    updateDate();
-    setInterval(updateDate, 1000);
-  });
-} else {
-  updateDate();
-  setInterval(updateDate, 1000);
-}
-</script>
-
 ::: {.hero}
 # CTG6TheMyth's Legendary Website
 
 Welcome! This is my legendary website showcasing my work, thoughts, and professional information.
-
-<div id="dynamic-date" style="font-style: italic; margin-top: 1rem; font-size: 0.9rem;"></div>
 :::
 
 ## Explore My Content
