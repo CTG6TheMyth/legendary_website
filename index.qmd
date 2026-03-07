@@ -2,7 +2,6 @@
 title: "CTG6TheMyth's Legendary Website"
 subtitle: "Projects, Blog & Professional Information"
 author: "Nick Jobe"
-date: today
 format: html
 ---
 

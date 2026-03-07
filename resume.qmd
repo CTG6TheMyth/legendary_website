@@ -1,32 +1,20 @@
 ---
 title: "Resume & About"
 author: "Nick Jobe"
-date: today
 format: html
 ---
 
-# About Nick Jobe
-
-Welcome! I'm Nick Jobe, and I'm passionate about learning, building, and sharing knowledge with others.
-
 ## About Me
 
-This section is where you can tell your story. Share information about:
-- Your background and interests
-- Your professional journey
-- Your skills and expertise
-- What drives and motivates you
-- Your goals and vision
-
-Feel free to customize this page to reflect your unique personality and professional brand.
-
----
+Welcome and All Aboard! I'm Nick Jobe, and I'm passionate about learning, building, and sharing knowledge with others. I'm current a senior at the College of William and Mary studying history and data science. I have a passion for industrial and railroad history, and enjoy listening to 80s soft rock. Enjoy your stay!
 
 ## Skills & Expertise
 
+Along with my extensive knowledge of niche historical concepts, I have a strong background in data science, programming, and research. I'm very familiar with a number of programming lenguages and tools including python, pandas, matplotlib, and SQL. I also have experience with data visualization, machine learning, and statistical analysis. I have a strong foundation in research methodologies and am skilled at analyzing and interpreting complex data sets. Along with all that, if you ever want someone to discuss the state of the coal industry, I'm your guy!
+
 Add your key skills and areas of expertise here. Consider organizing by category:
 
-- **Technical Skills**: Languages, frameworks, tools you're proficient in
+- **Technical Skills**: python, pandas, matplotlib, SQL.
 - **Professional Skills**: Communication, leadership, project management
 - **Domain Knowledge**: Industry expertise, specialized knowledge
 - **Soft Skills**: Problem-solving, creativity, collaboration
@@ -37,34 +25,19 @@ Add your key skills and areas of expertise here. Consider organizing by category
 
 ### Your Professional Journey
 
-Detail your work experience, projects, and accomplishments. Include:
-- Job titles and companies
-- Key responsibilities and achievements
-- Relevant projects and contributions
-- Timeline and duration
+My first paid job ever was scaring people at a local halloween attraction near my hometown. My most recent job was working as an economic consultant, serving clients operating in the agricultural, energy, coal, natural gas, grain, and plastic industries.
 
 ---
 
 ## Education & Certifications
 
-Share your educational background:
-- Degrees and institutions
-- Relevant certifications
-- Continuing education and learning
-- Courses or training programs
+I am currenty a student at William and Mary, soon to be graduating with a B.A. in History and a B.S. in Data Science.
 
 ---
 
 ## Get In Touch
 
-I'm always interested in connecting with others who share similar interests or goals. Feel free to reach out through:
-- [Your email]
-- [Your LinkedIn]
-- [Your GitHub]
-- [Your Twitter]
+I'm always interested in connecting with others who share similar interests or goals. You can reach me at [nickajobe56@gmail.com]
 
 ---
 
-::: {.callout-tip}
-This is a template to get you started. Customize it to showcase your unique story and accomplishments!
-:::
