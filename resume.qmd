@@ -1,0 +1,70 @@
+---
+title: "Resume & About"
+author: "Nick Jobe"
+date: today
+format: html
+---
+
+# About Nick Jobe
+
+Welcome! I'm Nick Jobe, and I'm passionate about learning, building, and sharing knowledge with others.
+
+## About Me
+
+This section is where you can tell your story. Share information about:
+- Your background and interests
+- Your professional journey
+- Your skills and expertise
+- What drives and motivates you
+- Your goals and vision
+
+Feel free to customize this page to reflect your unique personality and professional brand.
+
+---
+
+## Skills & Expertise
+
+Add your key skills and areas of expertise here. Consider organizing by category:
+
+- **Technical Skills**: Languages, frameworks, tools you're proficient in
+- **Professional Skills**: Communication, leadership, project management
+- **Domain Knowledge**: Industry expertise, specialized knowledge
+- **Soft Skills**: Problem-solving, creativity, collaboration
+
+---
+
+## Experience
+
+### Your Professional Journey
+
+Detail your work experience, projects, and accomplishments. Include:
+- Job titles and companies
+- Key responsibilities and achievements
+- Relevant projects and contributions
+- Timeline and duration
+
+---
+
+## Education & Certifications
+
+Share your educational background:
+- Degrees and institutions
+- Relevant certifications
+- Continuing education and learning
+- Courses or training programs
+
+---
+
+## Get In Touch
+
+I'm always interested in connecting with others who share similar interests or goals. Feel free to reach out through:
+- [Your email]
+- [Your LinkedIn]
+- [Your GitHub]
+- [Your Twitter]
+
+---
+
+::: {.callout-tip}
+This is a template to get you started. Customize it to showcase your unique story and accomplishments!
+:::

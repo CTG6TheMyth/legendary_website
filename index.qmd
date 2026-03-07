@@ -1,75 +1,49 @@
 ---
-title: "Welcome to the Legendary Website"
-subtitle: "Your gateway to amazing content"
-author: "Your Name"
+title: "CTG6TheMyth's Legendary Website"
+subtitle: "Projects, Blog & Professional Information"
+author: "Nick Jobe"
 date: today
 format: html
 ---
 
-::: {.hero}
-# Welcome to the Legendary Website
+<script>
+function updateDate() {
+  const now = new Date();
+  const estTime = new Date(now.toLocaleString('en-US', { timeZone: 'America/New_York' }));
+  const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+  const dateString = estTime.toLocaleDateString('en-US', options);
+  const timeString = estTime.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true });
+  document.getElementById('dynamic-date').textContent = `${dateString} at ${timeString} EST`;
+}
 
-This is the cover page of your legendary website built with Quarto. Here you can showcase your projects, blog posts, or any other content you want to share with the world.
+updateDate();
+setInterval(updateDate, 1000);
+</script>
+
+::: {.hero}
+# CTG6TheMyth's Legendary Website
+
+Welcome! This is my legendary website showcasing my work, thoughts, and professional information.
+
+<div id="dynamic-date" style="font-style: italic; margin-top: 1rem; font-size: 0.9rem;"></div>
 :::
 
-## Features
+## Explore My Content
 
 ::: {.grid}
-::: {.g-col-4}
-### 🚀 Easy to use
-Built with Quarto for seamless publishing
+::: {.g-col-6}
+### 📝 [Blog](blog.qmd)
+Read my latest articles, thoughts, and insights on projects and topics I'm passionate about.
 :::
 
-::: {.g-col-4}
-### 🌐 GitHub Pages ready
-Deploy directly to GitHub Pages
-:::
-
-::: {.g-col-4}
-### 🎨 Customizable
-Themes, layouts, and more
+::: {.g-col-6}
+### 💼 [Resume & About](resume.qmd)
+Learn more about my background, experience, and professional journey.
 :::
 :::
 
 ---
-title: "Welcome to the Legendary Website"
-subtitle: "Your gateway to amazing content"
-author: "Your Name"
-date: today
-format: html
----
-
-::: {.hero}
-# Welcome to the Legendary Website
-
-This is the cover page of your legendary website built with Quarto. Here you can showcase your projects, blog posts, or any other content you want to share with the world.
-:::
-
-## Features
-
-::: {.grid}
-::: {.g-col-4}
-### 🚀 Easy to use
-Built with Quarto for seamless publishing
-:::
-
-::: {.g-col-4}
-### 🌐 GitHub Pages ready
-Deploy directly to GitHub Pages
-:::
-
-::: {.g-col-4}
-### 🎨 Customizable
-Themes, layouts, and more
-:::
-:::
-
-## Get Started
-
-Explore the site using the navigation above, or check out our [about page](about.qmd).
 
 ::: {.callout-note}
-This website is hosted on GitHub Pages. To deploy, push your changes to the main branch and enable Pages in your repository settings.
+This website is built with [Quarto](https://quarto.org/) and hosted on GitHub Pages. Thank you for visiting!
 :::
-
-<!-- Trigger deployment -->

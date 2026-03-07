@@ -1,0 +1,35 @@
+---
+title: "Blog"
+author: "Nick Jobe"
+date: today
+format: html
+---
+
+# Blog Posts
+
+Welcome to my blog! Here you'll find articles, tutorials, thoughts, and insights on various topics.
+
+## Recent Posts
+
+---
+
+### Post Title Coming Soon
+
+*Posted on [Current Date]*
+
+This is where your blog posts will appear. Add new blog content here to share your ideas and experiences with your readers.
+
+You can organize posts by date or topic as you see fit. Consider adding:
+- Project updates
+- Technical tutorials
+- Thoughts and reflections
+- Learning experiences
+- News and announcements
+
+---
+
+## How to Add New Posts
+
+Simply create new sections in this file or create separate `.qmd` files for longer posts. Use the same YAML header format at the top of your files, and Quarto will automatically structure your content.
+
+Happy writing!
