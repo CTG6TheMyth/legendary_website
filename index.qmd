@@ -8,6 +8,7 @@ format: html
 
 <script>
 function updateDate() {
+  const now = new Date();
   const estFormatter = new Intl.DateTimeFormat('en-US', {
     timeZone: 'America/New_York',
     weekday: 'long',
@@ -19,12 +20,23 @@ function updateDate() {
     second: '2-digit',
     hour12: true
   });
-  const dateTimeString = estFormatter.format(new Date());
-  document.getElementById('dynamic-date').textContent = dateTimeString + ' EST';
+  const dateTimeString = estFormatter.format(now);
+  const dateElement = document.getElementById('dynamic-date');
+  if (dateElement) {
+    dateElement.textContent = dateTimeString + ' EST';
+  }
 }
 
-updateDate();
-setInterval(updateDate, 1000);
+// Wait for DOM to be ready before initial update
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', () => {
+    updateDate();
+    setInterval(updateDate, 1000);
+  });
+} else {
+  updateDate();
+  setInterval(updateDate, 1000);
+}
 </script>
 
 ::: {.hero}
