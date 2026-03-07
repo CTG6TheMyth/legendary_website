@@ -6,13 +6,11 @@ format: html
 
 ## About Me
 
-Welcome and All Aboard! I'm Nick Jobe, and I'm passionate about learning, building, and sharing knowledge with others. I'm current a senior at the College of William and Mary studying history and data science. I have a passion for industrial and railroad history, and enjoy listening to 80s soft rock. Enjoy your stay!
+Welcome and All Aboard! My name is Nick Jobe, and I'm passionate about learning, building, and sharing knowledge with others. I'm current a senior at the College of William and Mary studying history and data science. I have a passion for industrial and railroad history, and enjoy listening to 80s soft rock. Enjoy your stay!
 
 ## Skills & Expertise
 
-Along with my extensive knowledge of niche historical concepts, I have a strong background in data science, programming, and research. I'm very familiar with a number of programming lenguages and tools including python, pandas, matplotlib, and SQL. I also have experience with data visualization, machine learning, and statistical analysis. I have a strong foundation in research methodologies and am skilled at analyzing and interpreting complex data sets. Along with all that, if you ever want someone to discuss the state of the coal industry, I'm your guy!
-
-Add your key skills and areas of expertise here. Consider organizing by category:
+Along with my extensive knowledge of niche historical concepts, I have a strong background in data science, programming, and research. I'm very familiar with a number of programming languages and tools including python, pandas, matplotlib, and SQL. I also have experience with data visualization, machine learning, and statistical analysis. I have a strong foundation in research methodologies and am skilled at analyzing and interpreting complex data sets. Along with all that, if you ever want someone to discuss the state of the coal industry, I'm your guy!
 
 - **Technical Skills**: python, pandas, matplotlib, SQL.
 - **Professional Skills**: Communication, leadership, project management
