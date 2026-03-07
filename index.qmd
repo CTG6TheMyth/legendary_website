@@ -8,7 +8,7 @@ format: html
 ::: {.hero}
 # CTG6TheMyth's Legendary Website
 
-Welcome! This is my legendary website showcasing my work, thoughts, and professional information.
+Welcome! My name is Nick Jobe, I'm a student at the College of William and Mary, and this is my personal website where I share my projects, blog posts, and professional information. Feel free to explore and learn more about me and my work!
 :::
 
 ## Explore My Content
