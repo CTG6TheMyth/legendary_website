@@ -1,7 +1,6 @@
 ---
 title: "Blog"
 author: "Nick Jobe"
-date: today
 format: html
 ---
 
@@ -19,7 +18,7 @@ Welcome to my blog! Here you'll find articles, tutorials, thoughts, and insights
 
 On February 25th, 2026, I got wind that there was a CSX mine run originating out of Meadow Creek, WV, with empties destined for the old coal loadout at Green Valley, WV, at the end of the G&E Subdivision. Since I have been attending William and Mary, I have never heard of a train loading at this specific plant. Apparently, South Carolina Gas & Electric had recently signed a contract with Quinwood Mining, LLC, for steam coal to be delivered to one of their South Carolina coal fired power plants. Coal was apparently trucked from a local strip mine in Nicholas County, processed at the Brooke Prep Plant, and finally loaded into rail cars. This was the first train to load at this property since before the Covid-19 pandemic.
 
-!(Hunter%20R.%20Green%20Valley%20Train.jpg)
+![CSX train at Green Valley](Hunter%20R.%20Green%20Valley%20Train.jpg)
 
 Photographer Hunter Richardson, a friend of mine, captured an image of the loaded return trip, stating:
 
